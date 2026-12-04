@@ -1,3 +1,6 @@
+
+<img width="1536" height="228" alt="JDAdvanced c" src="https://github.com/user-attachments/assets/09424f01-6b34-48a5-b7ca-2cfe01e4ff9e" />
+
 # JDAdvanced
 JDAvanced is an extension created by fans(me) that enhances the functionality of the popular Java Discord API Wrapper, 
 [JDA](https://github.com/discord-jda/JDA). It provides additional features to simplify bot building, event creation, and more.
